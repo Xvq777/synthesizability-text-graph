@@ -1,0 +1,502 @@
+[
+ {
+  "name": "d7-c1-s0",
+  "model": "d7",
+  "input": "c1",
+  "seed": 0,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-c1-s0.json",
+  "priority": 0,
+  "cost": 1.5
+ },
+ {
+  "name": "d7-c0-s0",
+  "model": "d7",
+  "input": "c0",
+  "seed": 0,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-c0-s0.json",
+  "priority": 0,
+  "cost": 0.6
+ },
+ {
+  "name": "d7-c1-s1",
+  "model": "d7",
+  "input": "c1",
+  "seed": 1,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-c1-s1.json",
+  "priority": 0,
+  "cost": 1.5
+ },
+ {
+  "name": "d7-c0-s1",
+  "model": "d7",
+  "input": "c0",
+  "seed": 1,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-c0-s1.json",
+  "priority": 0,
+  "cost": 0.6
+ },
+ {
+  "name": "d7-c1-s2",
+  "model": "d7",
+  "input": "c1",
+  "seed": 2,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-c1-s2.json",
+  "priority": 0,
+  "cost": 1.5
+ },
+ {
+  "name": "d7-c0-s2",
+  "model": "d7",
+  "input": "c0",
+  "seed": 2,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-c0-s2.json",
+  "priority": 0,
+  "cost": 0.6
+ },
+ {
+  "name": "d7-c1-s3",
+  "model": "d7",
+  "input": "c1",
+  "seed": 3,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-c1-s3.json",
+  "priority": 0,
+  "cost": 1.5
+ },
+ {
+  "name": "d7-c0-s3",
+  "model": "d7",
+  "input": "c0",
+  "seed": 3,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-c0-s3.json",
+  "priority": 0,
+  "cost": 0.6
+ },
+ {
+  "name": "d7-c1-s4",
+  "model": "d7",
+  "input": "c1",
+  "seed": 4,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-c1-s4.json",
+  "priority": 0,
+  "cost": 1.5
+ },
+ {
+  "name": "d7-c0-s4",
+  "model": "d7",
+  "input": "c0",
+  "seed": 4,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-c0-s4.json",
+  "priority": 0,
+  "cost": 0.6
+ },
+ {
+  "name": "d7-mt_cif_symmetrized-s0",
+  "model": "d7",
+  "input": "mt_cif_symmetrized",
+  "seed": 0,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_cif_symmetrized-s0.json",
+  "priority": 1,
+  "cost": 7.7
+ },
+ {
+  "name": "d7-c2-s0",
+  "model": "d7",
+  "input": "c2",
+  "seed": 0,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-c2-s0.json",
+  "priority": 1,
+  "cost": 7.0
+ },
+ {
+  "name": "d7-mt_cif_p1-s0",
+  "model": "d7",
+  "input": "mt_cif_p1",
+  "seed": 0,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_cif_p1-s0.json",
+  "priority": 1,
+  "cost": 6.8
+ },
+ {
+  "name": "d7-mt_slices-s0",
+  "model": "d7",
+  "input": "mt_slices",
+  "seed": 0,
+  "dataset": "syn_slices",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_slices-s0.json",
+  "priority": 1,
+  "cost": 3.4
+ },
+ {
+  "name": "d7-mt_zmatrix-s0",
+  "model": "d7",
+  "input": "mt_zmatrix",
+  "seed": 0,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_zmatrix-s0.json",
+  "priority": 1,
+  "cost": 3.1
+ },
+ {
+  "name": "d0-c1-s0",
+  "model": "d0",
+  "input": "c1",
+  "seed": 0,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d0-c1-s0.json",
+  "priority": 2,
+  "cost": 1.5
+ },
+ {
+  "name": "d7-mt_atom_sequences_plusplus-s0",
+  "model": "d7",
+  "input": "mt_atom_sequences_plusplus",
+  "seed": 0,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_atom_sequences_plusplus-s0.json",
+  "priority": 2,
+  "cost": 0.6
+ },
+ {
+  "name": "d7-mt_composition-s0",
+  "model": "d7",
+  "input": "mt_composition",
+  "seed": 0,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_composition-s0.json",
+  "priority": 2,
+  "cost": 0.3
+ },
+ {
+  "name": "d0-c1-s1",
+  "model": "d0",
+  "input": "c1",
+  "seed": 1,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d0-c1-s1.json",
+  "priority": 2,
+  "cost": 1.5
+ },
+ {
+  "name": "d7-mt_atom_sequences_plusplus-s1",
+  "model": "d7",
+  "input": "mt_atom_sequences_plusplus",
+  "seed": 1,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_atom_sequences_plusplus-s1.json",
+  "priority": 2,
+  "cost": 0.6
+ },
+ {
+  "name": "d7-mt_composition-s1",
+  "model": "d7",
+  "input": "mt_composition",
+  "seed": 1,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_composition-s1.json",
+  "priority": 2,
+  "cost": 0.3
+ },
+ {
+  "name": "d0-c1-s2",
+  "model": "d0",
+  "input": "c1",
+  "seed": 2,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d0-c1-s2.json",
+  "priority": 2,
+  "cost": 1.5
+ },
+ {
+  "name": "d7-mt_atom_sequences_plusplus-s2",
+  "model": "d7",
+  "input": "mt_atom_sequences_plusplus",
+  "seed": 2,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_atom_sequences_plusplus-s2.json",
+  "priority": 2,
+  "cost": 0.6
+ },
+ {
+  "name": "d7-mt_composition-s2",
+  "model": "d7",
+  "input": "mt_composition",
+  "seed": 2,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_composition-s2.json",
+  "priority": 2,
+  "cost": 0.3
+ },
+ {
+  "name": "d0-c1-s3",
+  "model": "d0",
+  "input": "c1",
+  "seed": 3,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d0-c1-s3.json",
+  "priority": 2,
+  "cost": 1.5
+ },
+ {
+  "name": "d7-mt_atom_sequences_plusplus-s3",
+  "model": "d7",
+  "input": "mt_atom_sequences_plusplus",
+  "seed": 3,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_atom_sequences_plusplus-s3.json",
+  "priority": 2,
+  "cost": 0.6
+ },
+ {
+  "name": "d7-mt_composition-s3",
+  "model": "d7",
+  "input": "mt_composition",
+  "seed": 3,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_composition-s3.json",
+  "priority": 2,
+  "cost": 0.3
+ },
+ {
+  "name": "d0-c1-s4",
+  "model": "d0",
+  "input": "c1",
+  "seed": 4,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d0-c1-s4.json",
+  "priority": 2,
+  "cost": 1.5
+ },
+ {
+  "name": "d7-mt_atom_sequences_plusplus-s4",
+  "model": "d7",
+  "input": "mt_atom_sequences_plusplus",
+  "seed": 4,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_atom_sequences_plusplus-s4.json",
+  "priority": 2,
+  "cost": 0.6
+ },
+ {
+  "name": "d7-mt_composition-s4",
+  "model": "d7",
+  "input": "mt_composition",
+  "seed": 4,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_composition-s4.json",
+  "priority": 2,
+  "cost": 0.3
+ },
+ {
+  "name": "d7-mt_cif_symmetrized-s1",
+  "model": "d7",
+  "input": "mt_cif_symmetrized",
+  "seed": 1,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_cif_symmetrized-s1.json",
+  "priority": 3,
+  "cost": 7.7
+ },
+ {
+  "name": "d7-c2-s1",
+  "model": "d7",
+  "input": "c2",
+  "seed": 1,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-c2-s1.json",
+  "priority": 3,
+  "cost": 7.0
+ },
+ {
+  "name": "d7-mt_cif_p1-s1",
+  "model": "d7",
+  "input": "mt_cif_p1",
+  "seed": 1,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_cif_p1-s1.json",
+  "priority": 3,
+  "cost": 6.8
+ },
+ {
+  "name": "d7-mt_slices-s1",
+  "model": "d7",
+  "input": "mt_slices",
+  "seed": 1,
+  "dataset": "syn_slices",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_slices-s1.json",
+  "priority": 3,
+  "cost": 3.4
+ },
+ {
+  "name": "d7-mt_zmatrix-s1",
+  "model": "d7",
+  "input": "mt_zmatrix",
+  "seed": 1,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_zmatrix-s1.json",
+  "priority": 3,
+  "cost": 3.1
+ },
+ {
+  "name": "d7-mt_cif_symmetrized-s2",
+  "model": "d7",
+  "input": "mt_cif_symmetrized",
+  "seed": 2,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_cif_symmetrized-s2.json",
+  "priority": 3,
+  "cost": 7.7
+ },
+ {
+  "name": "d7-c2-s2",
+  "model": "d7",
+  "input": "c2",
+  "seed": 2,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-c2-s2.json",
+  "priority": 3,
+  "cost": 7.0
+ },
+ {
+  "name": "d7-mt_cif_p1-s2",
+  "model": "d7",
+  "input": "mt_cif_p1",
+  "seed": 2,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_cif_p1-s2.json",
+  "priority": 3,
+  "cost": 6.8
+ },
+ {
+  "name": "d7-mt_slices-s2",
+  "model": "d7",
+  "input": "mt_slices",
+  "seed": 2,
+  "dataset": "syn_slices",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_slices-s2.json",
+  "priority": 3,
+  "cost": 3.4
+ },
+ {
+  "name": "d7-mt_zmatrix-s2",
+  "model": "d7",
+  "input": "mt_zmatrix",
+  "seed": 2,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_zmatrix-s2.json",
+  "priority": 3,
+  "cost": 3.1
+ },
+ {
+  "name": "d7-mt_cif_symmetrized-s3",
+  "model": "d7",
+  "input": "mt_cif_symmetrized",
+  "seed": 3,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_cif_symmetrized-s3.json",
+  "priority": 3,
+  "cost": 7.7
+ },
+ {
+  "name": "d7-c2-s3",
+  "model": "d7",
+  "input": "c2",
+  "seed": 3,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-c2-s3.json",
+  "priority": 3,
+  "cost": 7.0
+ },
+ {
+  "name": "d7-mt_cif_p1-s3",
+  "model": "d7",
+  "input": "mt_cif_p1",
+  "seed": 3,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_cif_p1-s3.json",
+  "priority": 3,
+  "cost": 6.8
+ },
+ {
+  "name": "d7-mt_slices-s3",
+  "model": "d7",
+  "input": "mt_slices",
+  "seed": 3,
+  "dataset": "syn_slices",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_slices-s3.json",
+  "priority": 3,
+  "cost": 3.4
+ },
+ {
+  "name": "d7-mt_zmatrix-s3",
+  "model": "d7",
+  "input": "mt_zmatrix",
+  "seed": 3,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_zmatrix-s3.json",
+  "priority": 3,
+  "cost": 3.1
+ },
+ {
+  "name": "d7-mt_cif_symmetrized-s4",
+  "model": "d7",
+  "input": "mt_cif_symmetrized",
+  "seed": 4,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_cif_symmetrized-s4.json",
+  "priority": 3,
+  "cost": 7.7
+ },
+ {
+  "name": "d7-c2-s4",
+  "model": "d7",
+  "input": "c2",
+  "seed": 4,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-c2-s4.json",
+  "priority": 3,
+  "cost": 7.0
+ },
+ {
+  "name": "d7-mt_cif_p1-s4",
+  "model": "d7",
+  "input": "mt_cif_p1",
+  "seed": 4,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_cif_p1-s4.json",
+  "priority": 3,
+  "cost": 6.8
+ },
+ {
+  "name": "d7-mt_slices-s4",
+  "model": "d7",
+  "input": "mt_slices",
+  "seed": 4,
+  "dataset": "syn_slices",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_slices-s4.json",
+  "priority": 3,
+  "cost": 3.4
+ },
+ {
+  "name": "d7-mt_zmatrix-s4",
+  "model": "d7",
+  "input": "mt_zmatrix",
+  "seed": 4,
+  "dataset": "syn",
+  "config": "${PROJECT_ROOT}/configs_main/d7-mt_zmatrix-s4.json",
+  "priority": 3,
+  "cost": 3.1
+ }
+]

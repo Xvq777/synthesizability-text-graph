@@ -1,0 +1,7 @@
+rep,auc,n,selected
+composition,0.9172846007320293,2481,False
+atom_sequences_plusplus,0.9590580487456035,2481,False
+cif_symmetrized,0.9674767096392514,2481,False
+zmatrix,0.9633679844492553,2481,False
+slices,0.9755053016857477,2481,False
+cif_p1,0.9757669728707117,2481,True

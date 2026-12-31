@@ -1,0 +1,15 @@
+stage,variable,coef
+text,intercept,-0.6553454392042416
+text,composition,-0.058570829838508684
+text,atom_sequences_plusplus,-0.0297219992100606
+text,cif_symmetrized,0.062295253588023215
+text,zmatrix,0.3240936389216896
+text,slices,0.4755702419958624
+text,cif_p1,0.49260012673425263
+pu,intercept,-0.3513377914075045
+pu,PU raw,0.9911362910843029
+final,intercept,-0.038870017006529124
+final,Text fusion,0.4538371169926517
+final,PU calibrated,0.6472178630177927
+text-only,intercept,0.008533595745081715
+text-only,Text fusion,0.9810921664369913

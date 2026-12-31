@@ -1,0 +1,23 @@
+{
+  "model_type": "CompositionAttentionModel",
+  "use_spacegroup": false,
+  "d_model": 96,
+  "nhead": 4,
+  "num_layers": 2,
+  "dropout": 0.2,
+  "sg_dim": 0,
+  "sg_dropout": 0.0,
+  "force_p1_unknown": false,
+  "auto_gnome_p1_unknown": false,
+  "ordered_sg_override_csv": null,
+  "ordered_sg_override_column": "stable_sg",
+  "ordered_sg_override_map_size": 0,
+  "ordered_p1_unknown": false,
+  "disordered_p1_unknown": false,
+  "best_val_acc": 0.8348049281314168,
+  "best_epoch": 28,
+  "n_train": 87665,
+  "n_val": 9740,
+  "n_ordered": 46792,
+  "n_disordered": 50613
+}

@@ -1,0 +1,68 @@
+# House style of the paper-figures skill (same values as paper_style.rc_params()).
+# Use:  plt.style.use("<skills>/paper-figures/scripts/paper.mplstyle")
+# A style file can neither warn about nor handle a missing font.  Prefer
+# paper_style.apply_style(): it warns and falls back to Liberation Sans for drafts,
+# and apply_style(strict=True) stops when Arial is missing (F-13-41).
+# Values: references/spec.md.
+
+font.family         : Arial
+font.sans-serif     : Arial, Liberation Sans
+font.size           : 8.5
+font.weight         : normal
+axes.labelsize      : 9
+axes.titlesize      : 9
+axes.labelweight    : normal
+axes.titleweight    : normal
+xtick.labelsize     : 8
+ytick.labelsize     : 8
+legend.fontsize     : 8
+
+mathtext.fontset    : custom
+mathtext.rm         : Arial
+mathtext.it         : Arial:italic
+mathtext.bf         : Arial:bold
+mathtext.cal        : Arial
+mathtext.default    : regular
+
+axes.linewidth      : 0.6
+xtick.major.width   : 0.6
+ytick.major.width   : 0.6
+xtick.major.size    : 2.5
+ytick.major.size    : 2.5
+xtick.minor.visible : False
+ytick.minor.visible : False
+xtick.direction     : out
+ytick.direction     : out
+axes.spines.top     : False
+axes.spines.right   : False
+axes.grid           : False
+
+axes.edgecolor      : 1F2022
+axes.labelcolor     : 1F2022
+xtick.color         : 1F2022
+ytick.color         : 1F2022
+text.color          : 1F2022
+axes.facecolor      : white
+figure.facecolor    : white
+savefig.facecolor   : white
+
+legend.frameon      : False
+legend.handlelength : 1.6
+legend.labelspacing : 0.3
+legend.borderaxespad: 0.3
+
+lines.linewidth     : 1.2
+lines.markersize    : 5.3
+lines.markeredgewidth : 0.85
+patch.linewidth     : 0.85
+
+# Okabe-Ito adapted identity colours (color.md §4), in paper_style.CATEGORY_ORDER:
+# BLUE, GREEN, VIOLET, SKY, then the red family of the default method colour
+axes.prop_cycle     : cycler('color', ['005B93', '0A5A3C', '9861B0', '35A7D8', 'D6564C', 'E88A8E'])
+
+savefig.dpi         : 400
+savefig.bbox        : tight
+savefig.pad_inches  : 0.02
+pdf.fonttype        : 42
+ps.fonttype         : 42
+svg.fonttype        : none

@@ -1,0 +1,5 @@
+source_dir,label,test,train,val,total
+CSPD,0,124,372,104,600
+Ehull_5500,0,1090,3297,1113,5500
+phonon_structures,0,52,127,49,228
+solid_state_dataset_structure_mp,1,1215,3645,1215,6075

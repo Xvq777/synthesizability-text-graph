@@ -1,0 +1,72 @@
+{
+ "schema_version": 2,
+ "mode": "pure",
+ "dataset": {
+  "provider": "jsonl"
+ },
+ "checkpoint": {
+  "store": "torch"
+ },
+ "data_dir": "${PROJECT_ROOT}/data/syn",
+ "seed": 3,
+ "device": "cuda",
+ "cpu_threads": 2,
+ "representation": "mattext_cif_p1",
+ "max_tokens": 10752,
+ "plugins": [
+  "matdecision.encoders.phase2.causal_models",
+  "matdecision.extensions.geometry_probe",
+  "matdecision.extensions.syn_text"
+ ],
+ "decision": {
+  "family": "phase2_decider",
+  "name": "Mapika/decider-4b",
+  "revision": "585473dec4fa93f0325c2bf02dda7273b61f44c1",
+  "dtype": "bfloat16",
+  "gradient_checkpointing": true,
+  "lora": {
+   "rank": 16,
+   "alpha": 32,
+   "dropout": 0.05,
+   "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "in_proj_qkv",
+    "in_proj_z",
+    "in_proj_b",
+    "in_proj_a",
+    "out_proj"
+   ]
+  },
+  "snapshot_allow_patterns": [
+   "config.json",
+   "tokenizer.json",
+   "tokenizer_config.json",
+   "chat_template.jinja",
+   "generation_config.json",
+   "model.safetensors",
+   "decider_config.json"
+  ],
+  "hf_cache_dir": "${PROJECT_ROOT}/hf/hub"
+ },
+ "numerics": {
+  "deterministic": true
+ },
+ "input_pipeline": {
+  "prefetch_batches": 0
+ },
+ "train": {
+  "optimizer": "adamw",
+  "schedule": "warmup_constant",
+  "batch_size": 1,
+  "accumulation": 32,
+  "epochs": 10,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "patience": 2,
+  "warmup_ratio": 0.05,
+  "clip_norm": 1.0
+ }
+}

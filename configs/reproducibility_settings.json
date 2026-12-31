@@ -1,0 +1,124 @@
+{
+  "manuscript_title": "Screening inorganic crystals for synthesizability by integrating crystal text representations with crystal graphs",
+  "target_journal": "ACS Journal of Chemical Information and Modeling (JCIM)",
+  "versions": {
+    "manuscript_snapshot": "1231 submission package (GNoME_Fig5_3D_trial_20261203)",
+    "github_repository": "[GitHub repository link]",
+    "github_commit_or_tag": "[release tag / commit hash]",
+    "zenodo_dataset_doi": "[Zenodo dataset DOI]",
+    "zenodo_code_archive_doi": "[Zenodo code archive DOI]",
+    "external_database_releases": "[database versions and access dates]"
+  },
+  "dataset": {
+    "n_structures": 12403,
+    "n_positive": 6075,
+    "n_negative": 6328,
+    "label_definition": "1 = synthesizable positive (solid_state_dataset_structure_mp); 0 = hard-to-synthesize negative (Ehull_5500, CSPD, phonon_structures)",
+    "fixed_split": {
+      "source_file": "00_original_split_indices.csv",
+      "split_column": "set",
+      "train": 7441,
+      "validation": 2481,
+      "test": 2481,
+      "note": "The original split is used verbatim; no re-splitting was performed. All compared methods use this same split."
+    },
+    "audits": {
+      "exact_cross_split_cifs": 2,
+      "exact_duplicate_records": 4,
+      "cross_split_formula_overlap_groups": 441,
+      "missing_slices": {"train": 27, "validation": 7, "test": 6},
+      "duplicate_sensitivity_table": "04_result_tables/Table_S7_exact_duplicate_sensitivity.csv",
+      "source_stratification_table": "04_result_tables/Table_S6_source_stratification.csv",
+      "master_index_with_cif_sha256": "01_split_indices/01_structures.csv"
+    }
+  },
+  "representations": [
+    "composition",
+    "atom_sequences_plusplus",
+    "cif_symmetrized",
+    "zmatrix",
+    "slices",
+    "cif_p1"
+  ],
+  "models": {
+    "text_decider": {
+      "base_model": "Mapika/decider-4b",
+      "revision": "585473dec4fa93f0325c2bf02dda7273b61f44c1",
+      "main_comparison_seed": 0,
+      "configs_directory": "configs/model_configs/",
+      "config_count": 30,
+      "seed_sensitivity_table": "04_result_tables/Table_S3_BERT_seed_sensitivity.csv",
+      "weights_redistributed": false,
+      "weight_source": "original model provider / upstream release"
+    },
+    "text_bert": {
+      "role": "MatText BERT baseline comparison",
+      "seeds": 5,
+      "main_comparison_seed": 0,
+      "comparison_table": "04_result_tables/Table_S8_BERT_comparison.csv",
+      "aggregated_predictions": "02_evaluation_predictions/15_evaluation_predictions.csv",
+      "per_run_raw_outputs_redistributed": false,
+      "sha256_manifest": "00_provenance/27_source_manifest.csv"
+    },
+    "cgcnn_pu_learning": {
+      "upstream_method": "Jang et al., J. Am. Chem. Soc. 142, 18836-18843 (2020), DOI: 10.1021/jacs.0c07384",
+      "n_bags": 30,
+      "bag_membership": "01_split_indices/07_pu_membership_original_order.csv",
+      "per_bag_probabilities": "01_split_indices/08_pu_per_bag_probabilities.csv",
+      "bag_metrics_audit": "03_figure_source_data/28_pu_bag_raw_metrics_audit.csv",
+      "published_calibration_reference": "04_result_tables/Table_S9_PU_reference.csv",
+      "weights_redistributed": false
+    },
+    "disorder_classifier": {
+      "role": "independent disorder-tendency classifier; trained on a separate ordered/disordered dataset with no overlap with the 12,403-structure benchmark or the GNoME candidate set",
+      "architecture": "20-dimensional Magpie element descriptors -> linear + ReLU + LayerNorm -> 96-dim; element tokens -> two-layer four-head Transformer + stoichiometric pooling; concatenated with 48-dim space-group embedding -> fusion layer -> sigmoid",
+      "decision_threshold": 0.5,
+      "configs": ["configs/disorder_classifier_config.json", "configs/disorder_classifier_config_v2_sg.json"],
+      "weights_redistributed": false,
+      "accuracy_epoch_source": "03_figure_source_data/30_disorder_accuracy_epoch.csv",
+      "confusion_matrices": "03_SI_Only/SI_source_materials/disorder_confusion_matrices.csv"
+    },
+    "fusion": {
+      "first_level": "logit-space logistic regression on six representation scores; parameters in configs/fusion_params.json",
+      "second_level": "text + calibrated-PU logistic regression with inner out-of-fold fitting; coefficients in 04_result_tables/Table_S5_frozen_fusion_coefficients.csv",
+      "frozen_operating_point": {
+        "selection_basis": "validation outer out-of-fold scores, 99% precision target with maximum coverage",
+        "final_fusion_cutoff": 0.939461738049941,
+        "text_fusion_cutoff": 0.9580341841768643,
+        "pu_calibrated_cutoff": 0.9725964676120938,
+        "table": "04_result_tables/Table_5_frozen_screening.csv"
+      }
+    }
+  },
+  "evaluation": {
+    "bootstrap": {
+      "method": "structure-paired percentile bootstrap",
+      "resamples": 1500,
+      "seed": 20261130,
+      "interval": "95% confidence interval"
+    },
+    "probability_clipping_for_nll": [1e-7, 0.9999999],
+    "metrics": ["ROC AUC", "average precision (AP)", "F1", "accuracy", "NLL", "precision", "recall", "coverage", "confusion matrices"],
+    "gnome_application": {
+      "n_structures": 554054,
+      "shortlisted": 423144,
+      "shortlisted_predicted_disordered": 361401,
+      "shortlisted_predicted_disordered_share": 0.8540851341387329,
+      "paired_score_table": "02_evaluation_predictions/31_gnome_fusion_disorder.csv.gz",
+      "summary_table": "04_result_tables/Table_S14_gnome_screening.csv"
+    }
+  },
+  "environment": {
+    "analysis_requirements": "requirements.txt",
+    "training_environment_lock": "env/requirements_training_lock.txt",
+    "note": "Machine-specific directories in model_configs/*.json are replaced by ${PROJECT_ROOT}; set this variable to your local project root when re-running."
+  },
+  "provenance": {
+    "upstream_sha256_manifest": "00_provenance/27_source_manifest.csv (187 files)",
+    "gnome_sha256_manifest": "00_provenance/33_gnome_source_manifest.csv (6 files)"
+  },
+  "license": {
+    "original_code_and_configs": "MIT",
+    "third_party_components": "subject to their respective upstream licenses and data-use policies"
+  }
+}

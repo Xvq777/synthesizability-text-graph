@@ -1,0 +1,41 @@
+{
+ "description": "Decision-model six-representation fusion (Decider 4B v3, seed 0). p_rep = sigmoid((logit1 - logit0) / temperature); fused = sigmoid(intercept + sum(coef * logit(clip(p_rep, 1e-6, 1 - 1e-6)))). A structure without a SLICES text takes its composition score in the slices slot. Temperatures were fitted on the cal partition and the regression on the manuscript validation partition of the 12,403-structure dataset.",
+ "representations": [
+  "composition",
+  "atom_sequences_plusplus",
+  "cif_symmetrized",
+  "zmatrix",
+  "slices",
+  "cif_p1"
+ ],
+ "runs": {
+  "composition": "d7-mt_composition-s0",
+  "atom_sequences_plusplus": "d7-mt_atom_sequences_plusplus-s0",
+  "cif_symmetrized": "d7-mt_cif_symmetrized-s0",
+  "zmatrix": "d7-mt_zmatrix-s0",
+  "slices": "d7-mt_slices-s0",
+  "cif_p1": "d7-mt_cif_p1-s0"
+ },
+ "temperature": {
+  "composition": 1.4810419957264251,
+  "atom_sequences_plusplus": 1.1813772350305367,
+  "cif_symmetrized": 1.2182896404711676,
+  "zmatrix": 1.2645164540575877,
+  "slices": 1.119774860410422,
+  "cif_p1": 1.099047517524507
+ },
+ "coef": {
+  "composition": -0.08472247423181542,
+  "atom_sequences_plusplus": -0.036288415779310794,
+  "cif_symmetrized": 0.07519399346251532,
+  "zmatrix": 0.40926019975406164,
+  "slices": 0.5349759849873083,
+  "cif_p1": 0.5401737275699476
+ },
+ "intercept": -0.6552424032595546,
+ "test_check": {
+  "auc": 0.9840640623069972,
+  "errors": 143,
+  "nll": 0.15164914644875427
+ }
+}
