@@ -1,0 +1,25 @@
+{
+  "representations": [
+    "composition",
+    "atom_sequences_plusplus",
+    "cif_symmetrized",
+    "zmatrix",
+    "slices",
+    "cif_p1"
+  ],
+  "best_representation": "cif_p1",
+  "split_counts": {
+    "train": 7441,
+    "test": 2481,
+    "val": 2481
+  },
+  "missing_slices": {
+    "test": 6,
+    "train": 27,
+    "val": 7
+  },
+  "exact_duplicate_records": 4,
+  "cross_split_exact_cifs": 2,
+  "overlap_formula_groups": 441,
+  "spacegroup_unavailable": 0
+}
