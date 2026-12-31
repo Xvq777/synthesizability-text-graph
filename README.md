@@ -1,10 +1,5 @@
 # Reproducibility code for "Screening inorganic crystals for synthesizability by integrating crystal text representations with crystal graphs"
 
-> Prepared for submission to **ACS Journal of Chemical Information and Modeling (JCIM)**.
-> Review-stage public repository for anonymous evaluation. Fill `[GitHub repository link]`,
-> `[Zenodo dataset DOI]` and `[Zenodo code archive DOI]` in the manuscript Data and Software
-> Availability Statement before submission. Author names and affiliations are withheld during
-> peer review and will be added upon acceptance.
 
 ## Contents
 - `scripts/` — original, unrenamed analysis and plotting scripts (`build_data.py`,
@@ -46,7 +41,6 @@
    in `00_provenance/33_gnome_source_manifest.csv` (available from the original providers).
 
 ## Version pinning and licensing
-- External database release versions/access dates: `[database versions and access dates]`.
 - Source identifiers and CIF SHA-256 fingerprints of the 12,403 benchmark structures are in
   `01_split_indices/01_structures.csv` of the Zenodo dataset archive; upstream SHA-256 manifests
   are in `00_provenance/`.
